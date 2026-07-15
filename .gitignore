@@ -1,0 +1,10 @@
+.build/
+.build-*/
+.swiftpm/
+dist/
+output/
+release/
+windows/**/bin/
+windows/**/obj/
+tmp/
+.DS_Store
