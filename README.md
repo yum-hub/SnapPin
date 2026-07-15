@@ -77,14 +77,11 @@ Windows版を作るには、Microsoft .NET 10 SDKが必要です。このMacで�
 ./scripts/build-release.sh
 ```
 
-次の2つが`release/`へ作られます。
+次の配布ZIPが`release/`へ作られます。
 
 - `SnapPin-0.1.0-macOS-universal.zip`: Appleシリコン・Intel Mac対応アプリ、PDF説明書、最初に読むテキスト
-- `SnapPin-0.1.0-X-post-assets.zip`: X投稿文と1600×900の投稿画像
 - `SnapPin-0.1.0-Windows-x64.zip`: 64bit Windows対応EXE、PDF説明書、最初に読むテキスト
 
 現在の配布物は試用版で、AppleのDeveloper ID署名と公証は未実施です。警告なしで一般配布するには、Developer ID証明書を用意してAppleの公証を通す必要があります。
 
 Windows版も正式なコード署名は未実施です。一般配布ではMicrosoft Storeまたは信頼された証明書による署名が必要です。
-
-投稿画像の生成記録は`marketing/IMAGE_PROMPTS.md`にあります。

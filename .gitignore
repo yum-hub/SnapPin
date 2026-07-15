@@ -4,6 +4,9 @@
 dist/
 output/
 release/
+Resources/Marketing/
+marketing/
+scripts/create-marketing-assets.py
 windows/**/bin/
 windows/**/obj/
 tmp/
